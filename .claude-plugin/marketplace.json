@@ -22,14 +22,14 @@
       "displayName": "Graffish Media Tool",
       "category": "product",
       "description": "For Graffish founders and collaborators only: needs a GraffishMediaTool account. Includes Graffish Core. Ask Claude about your projects' ad, organic and lead results, and save post, reply and ad drafts for a person to review.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "dependencies": [
         "graffish-core"
       ],
       "source": {
         "source": "archive",
-        "url": "https://get.ops.graffish.com/claude/media-tool-0.3.0.zip",
-        "sha256": "47c29b908cdbac24d6f4f6dc59fd85fad4496fd0f8242dc2305d72ab1bdb7264"
+        "url": "https://get.ops.graffish.com/claude/media-tool-0.3.1.zip",
+        "sha256": "4af9355bfd98a19434f125378717addadc0ad41eba2376557d9131fd38fc9319"
       }
     },
     {
@@ -37,14 +37,14 @@
       "displayName": "Graffish Nucleus",
       "category": "product",
       "description": "For outside collaborators Graffish invited to Nucleus. Includes Graffish Core. Read-only search over the docs and code of the repos on your invite, the public-law corpus, and those products' Vercel deploys.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "dependencies": [
         "graffish-core"
       ],
       "source": {
         "source": "archive",
-        "url": "https://get.ops.graffish.com/claude/nucleus-0.1.0.zip",
-        "sha256": "b50792bf821901c4473da7d25a3ca5740112ac74385d1ecc38854c2e3e775001"
+        "url": "https://get.ops.graffish.com/claude/nucleus-0.1.1.zip",
+        "sha256": "216a467fdd1a60aad58114367aeebc28607617c20d0e33d4ce09e606f8c733a8"
       }
     },
     {
